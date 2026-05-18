@@ -2,5 +2,12 @@ const analyzeArray = require("./analyzeArray");
 
 
 test("Analyze an arrray to find average, min, max, length", () => {
-    expect(analyzeArray([2, 3, 5, 6])).toBe([3, 2, 6, 4])
+    expect(analyzeArray([1,8,3,4,2,6])).toStrictEqual(
+        {
+            average: 4,
+            min: 1,
+            max: 8,
+            length: 6
+        }
+    )
 })

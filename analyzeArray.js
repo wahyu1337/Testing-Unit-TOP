@@ -1,18 +1,13 @@
-function analyzeArray ([...numbers]) {
-    const object = {
-        average: () => {
-            return number.reduce((acc, current) => acc + current, 0) / number.length;
-        },
-        min: () => {
-            return number.reduce((a, b) => Math.min(a, b))
-        },
-        max: () => {
-            return number.reduce((a, b) => Math.max(a,b ))
-        },
-        length: () => {
-            return number.find((length) => number.length);
-        }
+function analyzeArray (nums) {
+    // if not an aray
+    if (!nums.length) return null;
+
+    return {
+        average: nums.reduce((acc, val) => acc + val, 0) / nums.length,
+        min: Math.min(...nums),
+        max: Math.max(...nums),
+        length: nums.length
     }
 }
 
-module.exports = analyzeArray;
+module.exports =  analyzeArray;
